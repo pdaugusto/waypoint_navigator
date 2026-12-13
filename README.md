@@ -1,9 +1,15 @@
 # 🤖 Waypoint Navigator — ROS2 Autonomous Mission Planner
 
 A ROS2 package for autonomous waypoint navigation using Nav2.  
+
+[![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-22314C?style=flat-square&logo=ros&logoColor=white)](https://docs.ros.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/pdaugusto/waypoint_navigator?style=flat-square&color=ff5a1f)](https://github.com/pdaugusto/waypoint_navigator/stargazers)
+[![Issues](https://img.shields.io/badge/discussions-open-ff5a1f?style=flat-square)](https://github.com/pdaugusto/waypoint_navigator/discussions)
+
 Define a sequence of goals in a YAML file and let the robot execute the full mission and return to its starting position automatically.
 
-> Tested on the **Smart Camaro** — an Ackermann-steering autonomous vehicle simulation developed at [GIPAR](https://github.com/gipar-ifba) / IFBA, Vitória da Conquista.
+> Tested on the **Smart Camaro** — an Ackermann-steering autonomous vehicle simulation developed at [GIPAR](https://github.com/GIPAR) / IFBA, Vitória da Conquista.
 
 ---
 
@@ -174,9 +180,20 @@ Mission complete ✅
 
 ---
 
+## 🔗 Related Projects
+
+| Project | What it is |
+|---|---|
+| [ros2-smooth-teleop](https://github.com/pdaugusto/ros2-smooth-teleop) | GUI teleoperator with acceleration ramp (NARA wheelchair) |
+| [ros2-depth-viz](https://github.com/pdaugusto/ros2-depth-viz) | Float depth → colorized RGB for web dashboards (ZED 2i) |
+| [noble-config](https://github.com/pdaugusto/noble-config) | Dashboard that edits robot source configs with backup/restore |
+| [GIPAR/noblecamaro](https://github.com/GIPAR/noblecamaro) | Smart Camaro — the Ackermann vehicle this was tested on |
+
+---
+
 ## 🏫 Context
 
-This package was developed and tested on the **Smart Camaro**, an Ackermann-steering autonomous vehicle simulation built with ROS2 Jazzy + Gazebo Harmonic at [GIPAR](https://github.com/gipar-ifba) — IFBA, Vitória da Conquista.
+This package was developed and tested on the **Smart Camaro**, an Ackermann-steering autonomous vehicle simulation built with ROS2 Jazzy + Gazebo Harmonic at [GIPAR](https://github.com/GIPAR) — IFBA, Vitória da Conquista.
 
 ---
 
